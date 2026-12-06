@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NITRO | سرویس ویژه</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Tahoma,Arial,sans-serif;
+background:#070b18;
+color:white;
+}
+header{
+padding:22px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #1b2540;
+}
+.logo{
+font-size:27px;
+font-weight:bold;
+color:#20d9ff;
+letter-spacing:3px;
+}
+.menu a{
+color:#ddd;
+text-decoration:none;
+font-size:13px;
+}
+.hero{
+text-align:center;
+padding:85px 20px 65px;
+background:radial-gradient(ellipse at top,#123b64,#070b18 70%);
+}
+.hero h1{
+font-size:42px;
+margin:0 0 20px;
+}
+.hero h1 span{color:#20d9ff}
+.hero p{
+color:#aab8cf;
+line-height:2.2;
+font-size:15px;
+}
+.btn{
+display:inline-block;
+margin-top:22px;
+padding:15px 32px;
+background:#14c8ed;
+color:#06101e;
+border-radius:12px;
+text-decoration:none;
+font-weight:bold;
+}
+.section{
+padding:45px 7%;
+text-align:center;
+}
+.section h2{
+font-size:25px;
+margin-bottom:30px;
+}
+.plans{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+}
+.plan{
+background:#101a30;
+border:1px solid #203957;
+padding:27px 18px;
+border-radius:18px;
+}
+.plan h3{color:#22d8ff}
+.price{
+font-size:24px;
+font-weight:bold;
+margin:22px 0;
+}
+.plan p{
+color:#aab8cf;
+font-size:13px;
+line-height:2;
+}
+.plan a{
+display:block;
+padding:13px;
+background:#173e5d;
+color:#fff;
+text-decoration:none;
+border-radius:10px;
+}
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:15px;
+}
+.feature{
+background:#101a30;
+padding:22px;
+border-radius:14px;
+color:#c6d5e9;
+line-height:2;
+}
+footer{
+text-align:center;
+padding:30px 15px;
+color:#8291a9;
+border-top:1px solid #1b2540;
+font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">NITRO</div>
+<div class="menu">
+<a href="#plans">تعرفه‌ها</a>
+</div>
+</header>
+
+<section class="hero">
+<h1>قدرت واقعی با <span>NITRO</span></h1>
+<p>
+به دنیای تجربه‌ای متفاوت خوش آمدید.<br>
+سرویس‌های ویژه NITRO را مشاهده کنید.
+</p>
+<a class="btn" href="#plans">مشاهده پلن‌ها</a>
+</section>
+
+<section class="section" id="plans">
+<h2>پلن‌های اشتراک</h2>
+<div class="plans">
+
+<div class="plan">
+<h3>پلن اقتصادی</h3>
+<p>مناسب استفاده شخصی</p>
+<div class="price">قیمت را وارد کنید</div>
+<a href="https://t.me/NitroNet_vip_bot">سفارش از ربات</a>
+</div>
+
+<div class="plan">
+<h3>پلن حرفه‌ای</h3>
+<p>انتخابی برای استفاده بیشتر</p>
+<div class="price">قیمت را وارد کنید</div>
+<a href="https://t.me/NitroNet_vip_bot">سفارش از ربات</a>
+</div>
+
+<div class="plan">
+<h3>پلن VIP</h3>
+<p>اشتراک ویژه NITRO</p>
+<div class="price">قیمت را وارد کنید</div>
+<a href="https://t.me/NitroNet_vip_bot">سفارش از ربات</a>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>چرا NITRO؟</h2>
+<div class="features">
+<div class="feature">⚡ پشتیبانی از طریق ربات</div>
+<div class="feature">🔐 ارائه اطلاعات اشتراک</div>
+<div class="feature">💎 پلن‌های متنوع</div>
+</div>
+</section>
+
+<section class="section">
+<h2>پشتیبانی و سفارش</h2>
+<p style="color:#aab8cf;line-height:2">
+برای مشاهده سرویس‌ها و ثبت درخواست، وارد ربات رسمی NITRO شوید.
+</p>
+<a class="btn" href="https://t.me/NitroNet_vip_bot">ورود به ربات NITRO</a>
+</section>
+
+<footer>
+NITRO © 2026 - All Rights Reserved
+</footer>
+
+</body>
+</html>
